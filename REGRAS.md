@@ -36,6 +36,8 @@ Neste periodo ficam proibidos somente
 - **Pornografia**
 - **Brigas**
 
+**EM CASO DE DESCUMPRIMENTO DA REGRA DE HORÁRIO LIVRE O INFRATOR SERÁ BANIDO ATÉ A MEIA NOITE DO DIA EM QUE OCORREU O DESCUMPRIMENTO.** 
+
 **Início do legado: 25/11/16**
 
 •Seja ativo, compartilhe conhecimento!✅
