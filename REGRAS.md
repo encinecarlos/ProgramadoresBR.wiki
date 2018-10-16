@@ -2,13 +2,13 @@
 
 ### **Regras**
  
-R157 - Proibido pirataria/cracking/meios ilegais
-RXXX - Proibido pornografia
-RWAR - Proibido brigas
-RRAC- Proibido preconceito
-RREL - Proibido falar sobre religião
-RDIV - Proibido divulgação sem permissão
-RPOL - Proibido falar sobre política.
+- Proibido Pirataria/cracking/meios ilegais [R157]
+- Proibido Pornografia [RXXX]
+- Proibido Brigas [RWAR ]
+- Proibido Preconceito [RPREC]
+- Proibido Falar sobre religião [RREL]
+- Proibido Divulgação sem permissão [RDIV]
+- Proibido Falar sobre política. [RPOL]
 
 ### **Foco**
  
@@ -26,7 +26,7 @@ RPOL - Proibido falar sobre política.
  Aqueles que não puderem ficar ativos durante a semana se justifiquem, seja por causa da faculdade, trabalho etc...
 
 ## Horários de tema livre no grupo
-- Segunda a Quinta das 22:00h até 00:00h
+- Segunda à Quinta das 22:00h até às 00:00h
 - De Sexta a partir das 22:00h até Domingo às 00:00h
 
 Neste periodo ficam proibidos somente
@@ -38,4 +38,4 @@ Neste periodo ficam proibidos somente
 
 **Início do legado: 25/11/16**
 
-•Seja ativo, compartilhe conhecimento!✅lhe conhecimento!✅
+•Seja ativo, compartilhe conhecimento! ✅
