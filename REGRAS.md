@@ -34,6 +34,7 @@ Neste periodo ficam proibidos somente
 - **Material pirata**
 - **Pornografia**
 - **Brigas**
+- **Racismo e demais formas de discriminação(preconceito)**
 
 **EM CASO DE DESCUMPRIMENTO DA REGRA DE HORÁRIO LIVRE O INFRATOR SERÁ BANIDO ATÉ A MEIA NOITE DO DIA EM QUE OCORREU O DESCUMPRIMENTO. [HLD]** 
 
