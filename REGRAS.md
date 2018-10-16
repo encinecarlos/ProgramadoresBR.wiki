@@ -9,6 +9,7 @@
 - Proibido Falar sobre religião [RREL]
 - Proibido Divulgação sem permissão [RDIV]
 - Proibido Falar sobre política. [RPOL]
+- Proibido Outros assuntos em horário padrão [HLD]
 
 ### **Foco**
  
@@ -34,7 +35,7 @@ Neste periodo ficam proibidos somente
 - **Pornografia**
 - **Brigas**
 
-**EM CASO DE DESCUMPRIMENTO DA REGRA DE HORÁRIO LIVRE O INFRATOR SERÁ BANIDO ATÉ A MEIA NOITE DO DIA EM QUE OCORREU O DESCUMPRIMENTO. [MHLD]** 
+**EM CASO DE DESCUMPRIMENTO DA REGRA DE HORÁRIO LIVRE O INFRATOR SERÁ BANIDO ATÉ A MEIA NOITE DO DIA EM QUE OCORREU O DESCUMPRIMENTO. [HLD]** 
 
 **Início do legado: 25/11/16**
 
