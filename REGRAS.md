@@ -2,15 +2,13 @@
 
 ### **Regras**
  
-- **Proibido material pirata**
-- **Proibido cracking/meios ilegais**
-- Proibido pornografia
-- Proibido brigas
-- Proibido preconceito
-- Proibido falar sobre religião
-- Proibido divulgação sem permissão
-- Proibido alterar nome e ícone do grupo
-- **Proibido falar sobre política.**
+R157 - Proibido pirataria/cracking/meios ilegais
+RXXX - Proibido pornografia
+RWAR - Proibido brigas
+RRAC- Proibido preconceito
+RREL - Proibido falar sobre religião
+RDIV - Proibido divulgação sem permissão
+RPOL - Proibido falar sobre política.
 
 ### **Foco**
  
@@ -25,11 +23,11 @@
 -  Toda semana terá um aviso como este para poder relembrar.
 -  Qualquer dúvida, qualquer desentendimento com os membros pode chamar os adms (caso eles não visualizarem).
 
- Aqueles que não puderem ficar ativos durante a semana se justifiquem, seja por causa da faculdade, trabalho etç...
+ Aqueles que não puderem ficar ativos durante a semana se justifiquem, seja por causa da faculdade, trabalho etc...
 
 ## Horários de tema livre no grupo
-Segunda a Quinta das 22:00 até 00:00
-de Sexta as 22:00 até Domingo a 00:00
+- Segunda a Quinta das 22:00h até 00:00h
+- De Sexta a partir das 22:00h até Domingo às 00:00h
 
 Neste periodo ficam proibidos somente
 - **Material pirata**
@@ -40,4 +38,4 @@ Neste periodo ficam proibidos somente
 
 **Início do legado: 25/11/16**
 
-•Seja ativo, compartilhe conhecimento!✅
+•Seja ativo, compartilhe conhecimento!✅lhe conhecimento!✅
