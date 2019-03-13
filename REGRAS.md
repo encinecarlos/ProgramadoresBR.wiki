@@ -26,9 +26,10 @@
 
  Aqueles que não puderem ficar ativos durante a semana se justifiquem, seja por causa da faculdade, trabalho etc...
 
-## Horários de tema livre no grupo
+## Horários de tema livre no grupo 
 - Segunda à Quinta das 22:00h até às 00:00h
 - De Sexta a partir das 22:00h até Domingo às 00:00h
+- **Os grupos com tema especifico não terão horário livre**
 
 Neste periodo ficam proibidos somente
 - **Material pirata**
